@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jay's Impact | Transforming Lives with Technology & Compassion</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Poppins',sans-serif;background:#050510;color:#fff;overflow-x:hidden;line-height:1.7;}
+a{text-decoration:none;color:inherit;}
+
+/* ---------- NAV ---------- */
+nav{position:fixed;top:0;left:0;width:100%;z-index:1000;display:flex;justify-content:space-between;align-items:center;padding:1rem 5%;background:rgba(0,0,20,0.6);backdrop-filter:blur(12px);}
+nav a.logo{font-size:1.8rem;font-weight:900;background:linear-gradient(90deg,#00f,#f00);-webkit-background-clip:text;color:transparent;}
+nav ul{display:flex;gap:1.5rem;list-style:none;}
+nav ul li a{color:#fff;font-weight:600;transition:.3s;}
+nav ul li a:hover{color:#0ff;}
+
+/* ---------- HERO ---------- */
+header{height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden;}
+header::before{
+  content:"";position:absolute;top:0;left:0;width:100%;height:100%;
+  background:url('https://github.com/mykelkitara-oss/feeding/blob/main/IMG_0075.jpeg?raw=true') center/cover no-repeat;
+  filter:brightness(0.5);
+}
+.hero-content{position:relative;z-index:2;max-width:850px;padding:2rem;}
+.hero-content h1{font-size:3.8rem;font-weight:900;background:linear-gradient(90deg,#0ff,#f00,#00f);-webkit-background-clip:text;color:transparent;animation:hue 10s linear infinite;}
+.hero-content p{font-size:1.2rem;margin-top:1rem;color:#ddd;}
+.hero-content a{display:inline-block;margin-top:2rem;padding:1rem 2.5rem;background:linear-gradient(90deg,#00f,#f00);border-radius:50px;font-weight:700;box-shadow:0 0 30px #00f,0 0 30px #f00;}
+.hero-content a:hover{transform:scale(1.05);}
+
+/* ---------- VIDEO ---------- */
+.video-section{text-align:center;padding:4rem 1rem;background:#0a0a15;}
+.video-section h2{font-size:2rem;margin-bottom:1.5rem;color:#00f;}
+.video-wrapper{max-width:900px;margin:0 auto;border-radius:20px;overflow:hidden;box-shadow:0 0 30px rgba(0,0,255,0.4);}
+video{width:100%;height:auto;}
+
+/* ---------- SECTIONS ---------- */
+.section{padding:6rem 8%;position:relative;}
+.section h2{text-align:center;font-size:2.5rem;color:#0ff;margin-bottom:2rem;}
+.section h2::after{content:'';width:70px;height:4px;background:#f00;display:block;margin:0.5rem auto;border-radius:2px;}
+
+/* ---------- ABOUT ---------- */
+.about{display:flex;align-items:center;gap:3rem;flex-wrap:wrap;}
+.about img{flex:1;min-width:300px;border-radius:20px;box-shadow:0 20px 50px rgba(0,0,255,0.2);}
+.about .text{flex:1;min-width:300px;}
+.about .text h3{font-size:1.8rem;color:#00f;margin-bottom:1rem;}
+.about .text p{color:#ccc;font-size:1.1rem;margin-top:1rem;}
+
+/* ---------- IMPACT ---------- */
+.impact-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:2rem;margin-top:3rem;}
+.stat{background:rgba(255,255,255,0.05);padding:2rem;border-radius:16px;text-align:center;box-shadow:0 0 25px rgba(0,0,255,0.2);}
+.stat h3{font-size:2.5rem;color:#0ff;}
+.stat p{color:#aaa;margin-top:.5rem;}
+
+/* ---------- PROGRAMS ---------- */
+.programs{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:2rem;}
+.program{background:rgba(255,255,255,0.05);border-radius:16px;overflow:hidden;transition:.4s;}
+.program:hover{transform:translateY(-8px);box-shadow:0 0 30px rgba(0,0,255,0.4);}
+.program img{width:100%;height:220px;object-fit:cover;}
+.program .info{padding:1.5rem;}
+.program h4{color:#0ff;margin-bottom:.8rem;}
+
+/* ---------- DONATE ---------- */
+.donate{text-align:center;padding:5rem 2rem;background:linear-gradient(135deg,#00f,#f00);color:#fff;border-radius:20px;margin:6rem 8%;}
+.donate h2{font-size:2.5rem;margin-bottom:1rem;}
+.donate p{font-size:1.1rem;margin-bottom:2rem;}
+.donate a{background:#fff;color:#00f;padding:1rem 2.5rem;border-radius:30px;font-weight:700;}
+.donate a:hover{background:#f4f4f4;}
+
+/* ---------- SIGN-UP ---------- */
+.signup{text-align:center;background:#001020;padding:5rem 2rem;border-radius:20px;margin:6rem 8%;}
+.signup h2{color:#0ff;margin-bottom:1rem;}
+.signup form{max-width:600px;margin:0 auto;display:flex;flex-direction:column;gap:1rem;}
+.signup input,.signup textarea{padding:1rem;border:none;border-radius:10px;font-size:1rem;}
+.signup button{padding:1rem;border:none;background:linear-gradient(90deg,#00f,#f00);color:#fff;border-radius:30px;font-weight:700;cursor:pointer;}
+.signup button:hover{transform:scale(1.05);}
+
+/* ---------- FOOTER ---------- */
+footer{text-align:center;padding:3rem 2rem;background:#000820;color:#aaa;}
+footer a{color:#0ff;}
+footer a:hover{text-decoration:underline;}
+
+@keyframes hue{0%{filter:hue-rotate(0deg);}100%{filter:hue-rotate(360deg);}}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#" class="logo">Jay's Impact</a>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#impact">Impact</a></li>
+    <li><a href="#programs">Programs</a></li>
+    <li><a href="#donate">Donate</a></li>
+    <li><a href="#signup">Sign Up</a></li>
+  </ul>
+</nav>
+
+<header>
+  <div class="hero-content">
+    <h1>Building Hope. Changing Lives.</h1>
+    <p>Together, we create a world where compassion fuels transformation — one family, one meal, one act of kindness at a time.</p>
+    <a href="#donate">Join the Movement</a>
+  </div>
+</header>
+
+<section class="video-section">
+  <h2>Watch Our Story</h2>
+  <div class="video-wrapper">
+    <video controls>
+      <source src="https://github.com/mykelkitara-oss/feeding/raw/main/%E2%80%9CThis%20is%20who%20Jay%E2%80%99s%20Impact%20is!%20%F0%9F%92%AA%F0%9F%8F%BD%E2%9C%A8%20We%E2%80%99re%20on%20a%20mission%20to%20impact%20lives%20and%20build%20a%20better%20future.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+</section>
+
+<section class="section about" id="about">
+  <img src="https://github.com/mykelkitara-oss/feeding/blob/main/Hello!%20I%20am%20Jarvis%20Chaney.jpeg?raw=true" alt="Jarvis Chaney">
+  <div class="text">
+    <h2>About Jay's Impact</h2>
+    <h3>Founded by Jarvis Chaney</h3>
+    <p>Jay’s Impact is a movement of love, unity, and empowerment based in Decatur, GA. Founded by <strong>Jarvis Chaney</strong>, our mission is to uplift our community through food distribution, youth mentorship, and rebuilding hope for families.</p>
+    <p>We believe compassion and innovation can break cycles of struggle — and together, we can create lasting change that transforms lives.</p>
+  </div>
+</section>
+
+<section class="section" id="impact">
+  <h2>Our Impact</h2>
+  <div class="impact-stats">
+    <div class="stat"><h3>10,000+</h3><p>Meals Served</p></div>
+    <div class="stat"><h3>500+</h3><p>Volunteers</p></div>
+    <div class="stat"><h3>25+</h3><p>Events Hosted</p></div>
+    <div class="stat"><h3>∞</h3><p>Lives Changed</p></div>
+  </div>
+</section>
+
+<section class="section" id="programs">
+  <h2>Our Programs</h2>
+  <div class="programs">
+    <div class="program">
+      <img src="https://github.com/mykelkitara-oss/feeding/blob/main/IMG_1908.jpeg?raw=true" alt="One-on-One Mentoring">
+      <div class="info">
+        <h4>One-on-One Mentoring</h4>
+        <p>Personal guidance and mentorship for youth, helping them achieve their goals and build confidence.</p>
+      </div>
+    </div>
+    <div class="program">
+      <img src="https://github.com/mykelkitara-oss/feeding/blob/main/IMG_0153.jpeg?raw=true" alt="Youth Empowerment">
+      <div class="info">
+        <h4>Youth Empowerment</h4>
+        <p>Group programs teaching leadership, teamwork, and skills to succeed in school and life.</p>
+      </div>
+    </div>
+    <div class="program">
+      <img src="https://github.com/mykelkitara-oss/feeding/blob/main/A17732CB-23EB-463E-B5BC-8E2480667060.jpeg?raw=true" alt="Community Rebuilding">
+      <div class="info">
+        <h4>Community Rebuilding</h4>
+        <p>Hands-on initiatives to repair neighborhoods, restore homes, and uplift community spirits.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="donate" id="donate">
+  <h2>Donate Today</h2>
+  <p>Your contribution fuels transformation — providing food, education, and hope to families in need.</p>
+  <a href="#">Donate Now</a>
+</section>
+
+<section class="signup" id="signup">
+  <h2>Sign Up to Get Involved</h2>
+  <p>Be part of something bigger. Join our mission today.</p>
+  <form action="https://formspree.io/f/mvgprgpn" method="POST" id="signupForm">
+    <input type="text" name="name" placeholder="Full Name" required>
+    <input type="email" name="email" placeholder="Email Address" required>
+    <textarea name="message" rows="4" placeholder="Tell us how you’d like to help..."></textarea>
+    <button type="submit">Join the Movement</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2025 Jay’s Impact | Built with ❤️ for the Community</p>
+  <p>Follow us on <a href="https://instagram.com/jaysimpact" target="_blank">@jaysimpact</a></p>
+</footer>
+
+<script>
+document.getElementById("signupForm").addEventListener("submit", function(e){
+  alert("Thank you for signing up! Jarvis will text you soon 🤖📱");
+});
+</script>
+
+</body>
+</html>
